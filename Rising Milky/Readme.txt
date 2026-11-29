@@ -1,8 +1,13 @@
 Name: Rising Milky
 
-Dating: Version: 1.13A
+Dating: Version: 1.13B
 
 Some sprites: Expressions, Hair, Custom Fluffy, Suggestive, Protogen Suit
+
+Major Revisions: From The Folder Protogen at Suit as Down Arms: The Location is beneath the armor, shortened by one segment.
+
+_______________________________
+Previous dating: Version: 1.13A
 
 New addition sprites: The Eyes from the new version at idea lock in.
 

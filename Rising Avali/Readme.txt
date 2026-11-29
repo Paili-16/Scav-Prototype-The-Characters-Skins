@@ -1,8 +1,15 @@
 Name: Rising Avali
 
-Dating: Version: 1.01
+Dating: Version: 1.01A
 
 Some sprites: Expressions, Hair, Custom Velociraptor, Suggestive, Tail, Protogen Suit
+
+Minor Revisions: From The Folder Protogen at Eyes Alternated: The Eye Locked In had forgotten added.
+
+Major Revisions: From The Folder Protogen at Suit as Down Arms: The Location is beneath the armor, shortened by one segment.
+
+_______________________________
+Previous dating: Version: 1.01
 
 New addition sprites: The Eyes from the new version at idea lock in.
 

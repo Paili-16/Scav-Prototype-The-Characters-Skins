@@ -1,8 +1,13 @@
 Name: Rising Dune
 
-Dating: Version: 1.01A
+Dating: Version: 1.01B
 
 Some sprites: Expressions, Custom Insects, Suggestive, Protogen Suit
+
+Major Revisions: From The Folder Protogen at Suit as Down Arms: The Location is beneath the armor, shortened by one segment.
+
+_______________________________
+Previous dating: Version: 1.01A
 
 New addition sprites: The Eyes from the new version at idea lock in.
 

@@ -1,8 +1,15 @@
 Name: Rising Avali (White)
 
-Dating: Version: 1.01A
+Dating: Version: 1.01B
 
 Some sprites: Expressions, Hair, Custom Velociraptor, Suggestive, Tail, Protogen Suit
+
+Minor Revisions: From The Folder Protogen at Eyes Alternated: The Eye Locked In had forgotten added.
+
+Major Revisions: From The Folder Protogen at Suit as Down Arms: The Location is beneath the armor, shortened by one segment.
+
+_______________________________
+Previous dating: Version: 1.01A
 
 Minor Revisions: From The Folder at Eyes Narrowed as Eye Locked In: The Location is above and behind the eye, near the eyelashes, there is a pixel shader as transparent and performs to vertical flip.
 

@@ -1,8 +1,13 @@
 Name: Rising Expie
 
-Dating: Version: 1.16A
+Dating: Version: 1.16B
 
 Some sprites: Expressions, Hair, Custom Fluffy, Suggestive, Protogen Suit, Skull Parts
+
+Major Revisions: From The Folder Protogen at Suit as Down Arms: The Location is beneath the armor, shortened by one segment.
+
+_______________________________
+Previous dating: Version: 1.16A
 
 New addition sprites: The Eyes from the new version at idea lock in.
 
