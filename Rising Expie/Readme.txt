@@ -1,8 +1,13 @@
 Name: Rising Expie
 
-Dating: Version: 1.16B
+Dating: Version: 1.16C
 
 Some sprites: Expressions, Hair, Custom Fluffy, Suggestive, Protogen Suit, Skull Parts
+
+Minor Revisions: From The Folder at Eyes Cry as Eye Panic: The Location is at the very front on top of the eyelash, forgotten added a transparent pixel. 
+
+_______________________________
+Previous dating: Version: 1.16B
 
 Major Revisions: From The Folder Protogen at Suit as Down Arms: The Location is beneath the armor, shortened by one segment.
 
