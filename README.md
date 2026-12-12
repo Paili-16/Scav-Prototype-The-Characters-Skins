@@ -12,10 +12,10 @@ Just from my idea like colorful of mottled streaks and lines, nexttime I will ad
 <img width="300" height="300" alt="RisingExpie" src="https://github.com/user-attachments/assets/7c319dda-be3c-46ae-bab7-aaf1ba375537" />
 
 ### [Milky (Rising)](https://github.com/Paili-16/Scav-Prototype-The-Characters-Skins/tree/main/Milky%20(Rising))
-<img width="300" height="300" alt="MilkyRising" src="https://github.com/user-attachments/assets/6993ca82-f81a-4736-ac5c-f257e8c099ea" />
+<img width="602" height="300" alt="MilkyRising" src="https://github.com/user-attachments/assets/0c135533-d162-46ba-b7fd-dfb023b6b79e" />
 
 ### [Rising Milky](https://github.com/Paili-16/Scav-Prototype-The-Characters-Skins/tree/main/Rising%20Milky)
-<img width="300" height="300" alt="RisingMilky" src="https://github.com/user-attachments/assets/7c2c709d-440e-470b-9076-793b2487fa5b" />
+<img width="602" height="300" alt="RisingMilky" src="https://github.com/user-attachments/assets/90cf6053-64ef-4dd9-98ff-e0247c0df0d4" />
 
 ### [Rising Dune](https://github.com/Paili-16/Scav-Prototype-The-Characters-Skins/tree/main/Rising%20Dune)
 <img width="300" height="300" alt="RisingDune" src="https://github.com/user-attachments/assets/94139ea0-696e-43ce-ad1c-a015673f4abb" />
@@ -59,6 +59,10 @@ I have no longer to make sharedassets1.assets an file.
 [dogederp](https://github.com/dogederp) is right, I understand, I don't need to make this sharedassets1.assets for waste of my time.
 And thank you [dogederp](https://github.com/dogederp) for make me understand.
 
+The Type Milky skins, it only can using available in the full game. And make sure to unlocked milky is finish running to met one of the Dr.Unknown, as science. I’m pretty sure you wouldn't like him when end of the game in the story. Actually, you already grasped about this game. I'm was asking who someone else, one the who hasn't yet grasped this game. (Just make sure I'm not joking)
+
+If you have a question, how to unlocked Dune? You must finish milky running end to met one of the Dr.Unknown. That's is only I suppose. Perhaps this [mod](https://www.nexusmods.com/scavprototype/mods/884) (This would might make you satisfy for simple play)
+
 ## Currents The Character Skins Mode
 The character skins are currently sourced was from linked mods and supportion:
 
@@ -66,11 +70,11 @@ The character skins are currently sourced was from linked mods and supportion:
 
 [Player Sprite Replacer](https://github.com/dogederp/CasultiesUnknown_Player-sprite-replacer) (Currently in use) by [dogederp](https://github.com/dogederp)
 
-[Change Skin Multiplayer](https://github.com/05126619z/ChangeSkin-Multiplayer) by [05126619z](https://github.com/05126619z) & [dogederp](https://github.com/dogederp)
+[Change Skin Multiplayer](https://github.com/05126619z/ChangeSkin-Multiplayer) (Old Version) by [05126619z](https://github.com/05126619z) & [dogederp](https://github.com/dogederp)
 
-[Multiplayer Sprite Replacer](https://www.nexusmods.com/scavprototype/mods/74) by [zv7i](https://www.nexusmods.com/scavprototype/users/157219828)
+[Multiplayer Sprite Replacer](https://www.nexusmods.com/scavprototype/mods/74) (Old Version) by [zv7i](https://www.nexusmods.com/scavprototype/users/157219828)
 
-[Multiplayer Sprite Player Customizer](https://www.nexusmods.com/scavprototype/mods/139) by [rusiber](https://www.nexusmods.com/profile/rusiber?gameId=8391)
+[Multiplayer Sprite Player Customizer](https://www.nexusmods.com/scavprototype/mods/139) (Old Version) by [rusiber](https://www.nexusmods.com/profile/rusiber?gameId=8391)
 
 [New Multiplayer Sprite Replacer](https://www.nexusmods.com/scavprototype/mods/817) by [Lenruii](https://www.nexusmods.com/profile/Lenruii?gameId=8391)
 
