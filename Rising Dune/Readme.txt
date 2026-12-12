@@ -1,5 +1,7 @@
 Name: Rising Dune
 
+Type sprites: Expie
+
 Dating: Version: 1.01B
 
 Some sprites: Expressions, Custom Insects, Suggestive, Protogen Suit

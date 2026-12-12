@@ -1,5 +1,7 @@
 Name: Rising Avali
 
+Type sprites: Expie
+
 Dating: Version: 1.01A
 
 Some sprites: Expressions, Hair, Custom Velociraptor, Suggestive, Tail, Protogen Suit

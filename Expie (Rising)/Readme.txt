@@ -1,5 +1,7 @@
 Name: Expie (Rising)
 
+Type sprites: Expie
+
 Dating: Version: 1.16C
 
 Some sprites: Expressions, Hair, Custom Fluffy, Suggestive, Protogen Suit, Skull Parts
